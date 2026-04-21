@@ -1,0 +1,23 @@
+# PlatformIO build artifacts
+.pio/
+build/
+*.o
+*.d
+*.a
+*.elf
+*.hex
+*.bin
+
+# VSCode
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
